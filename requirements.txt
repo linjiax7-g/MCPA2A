@@ -1,0 +1,10 @@
+google-genai
+google-adk
+a2a-sdk
+flask
+flask-cors
+uvicorn
+nest-asyncio
+httpx
+termcolor
+python-dotenv
